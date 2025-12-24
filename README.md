@@ -1,16 +1,39 @@
-# React + Vite
+#  Task Tracker App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and responsive **Task Tracker** built with **React**.  
+It allows users to add, complete, delete, and track their daily tasks with persistent dark mode and data storage.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+### Dark Mode
+- Toggle between **Light** and **Dark Mode**.
+- Preference is saved in **localStorage** and automatically restored on reload.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Task Management
+- Add new tasks.
+- Mark tasks as **completed** or **incomplete**.
+- Delete tasks instantly.
+- Prevent adding empty tasks.
 
-## Expanding the ESLint configuration
+### Task Statistics
+- View total, completed, and remaining tasks.
+- Data is shared globally between pages using **React Context API**.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Persistence
+- Tasks and theme settings persist using **localStorage**.
+
+### Routing
+- Uses **React Router** for page navigation between:
+  - `Home` → Add and manage tasks
+  - `Stats` → View task statistics
+
+### Responsive Design
+- Fully responsive for desktop and mobile devices.
+- Simple and clear UI with light/dark contrast.
+
+---
+
+##  Project Structure
+
